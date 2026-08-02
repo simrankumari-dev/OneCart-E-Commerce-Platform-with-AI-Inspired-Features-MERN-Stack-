@@ -136,7 +136,7 @@ The application is fully responsive and optimized for:
 ### Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/simrankumari-dev/ShopGenius-E-Commerce-Platform-with-AI-Inspired-Features-MERN-Stack-
 ```
 
 ### Frontend
